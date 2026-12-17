@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - ToolShare Bangladesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-title">
+        <h1>ToolShare</h1>
+        <p>A Tool-Rental Marketplace for Bangladesh</p>
+    </div>
+
+    <div class="box small">
+        <h3>Login to Your Account</h3>
+
+        <form action="renter.html">
+            <div>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <div>
+                <label for="role">Login As:</label>
+                <select name="role" id="role">
+                    <option value="renter">Renter (Borrow Tools)</option>
+                    <option value="owner">Tool Owner (Rent Out Tools)</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+
+            <div class="btn-group">
+                <input type="submit" value="Login">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+
+        <p class="center muted">New to ToolShare? <a href="register.html">Create an account</a></p>
+
+        <div class="demo-links">
+            <p>Quick Dashboard Preview:</p>
+            <a href="renter.html">Renter Dashboard</a>
+            <a href="owner.html">Tool Owner Dashboard</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </div>
+    </div>
+
+</body>
+</html>

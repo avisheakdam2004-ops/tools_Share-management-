@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tool Owner Dashboard - ToolShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Tool<span>Share</span> | Tool Owner</h2>
+        <nav>
+            <a href="#add" class="active">Add Tool</a>
+            <a href="#mytools">My Tools</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#requests">Booking Requests</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#history">History</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html" class="logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <div class="page-title">
+        <h1>Tool Owner Dashboard</h1>
+        <p>List your unused tools, manage rental pricing, and approve bookings</p>
+    </div>
+
+    <div class="box">
+        <h3>Owner Performance Overview</h3>
+        <div class="cards">
+            <div class="card"><span>Listed Tools</span><b>5</b></div>
+            <div class="card accent"><span>Pending Requests</span><b>3</b></div>
+            <div class="card"><span>Active Rentals</span><b>2</b></div>
+            <div class="card"><span>Total Earnings</span><b>24,800 BDT</b></div>
+        </div>
+    </div>
+
+    <div class="box" id="add">
+        <h3>Add New Tool Listing</h3>
+        <form class="form-grid">
+            <div>
+                <label for="toolname">Tool Name:</label>
+                <input type="text" name="toolname" id="toolname" placeholder="e.g., Sony PS5, Canon DSLR, Power Drill" required>
+            </div>
+            <div>
+                <label for="category">Category:</label>
+                <select name="category" id="category">
+                    <option value="gaming">Gaming &amp; Consoles</option>
+                    <option value="camera">Cameras &amp; Drones</option>
+                    <option value="powertools">Power &amp; DIY Tools</option>
+                    <option value="audio">Audio &amp; Events</option>
+                    <option value="projector">Projectors &amp; Office</option>
+                    <option value="camping">Camping &amp; Outdoor</option>
+                </select>
+            </div>
+            <div>
+                <label for="hourly">Hourly Rental Price (BDT):</label>
+                <input type="number" name="hourly" id="hourly" min="0" placeholder="e.g., 350">
+            </div>
+            <div>
+                <label for="daily">Daily Rental Price (BDT):</label>
+                <input type="number" name="daily" id="daily" min="0" placeholder="e.g., 1500">
+            </div>
+            <div>
+                <label for="location">Pickup Location:</label>
+                <input type="text" name="location" id="location" placeholder="e.g., Dhanmondi, Dhaka">
+            </div>
+            <div>
+                <label for="availability">Availability Status:</label>
+                <select name="availability" id="availability">
+                    <option value="available">Available</option>
+                    <option value="unavailable">Unavailable</option>
+                </select>
+            </div>
+            <div class="full-width">
+                <label for="toolimg">Upload Tool Image:</label>
+                <input type="file" name="toolimg" id="toolimg" accept="image/*">
+            </div>
+            <div class="full-width">
+                <label for="description">Tool Description &amp; Included Accessories:</label>
+                <textarea name="description" id="description" rows="3" placeholder="Mention condition, accessories included, and usage guidelines..."></textarea>
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Publish Tool Listing">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+    </div>
+
+    <div class="box" id="mytools">
+        <h3>My Listed Tools</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Hourly Rate</th>
+                    <th>Daily Rate</th>
+                    <th>Location</th>
+                    <th>Availability</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td><b>Sony PlayStation 5 (PS5)</b></td>
+                    <td>Gaming &amp; Consoles</td>
+                    <td class="price-tag">350 BDT</td>
+                    <td class="price-tag">1,500 BDT</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td>
+                        <input type="button" value="Edit" class="btn-sm">
+                        <input type="button" value="Delete" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>GoPro HERO12 Black Action Cam</b></td>
+                    <td>Cameras &amp; Drones</td>
+                    <td class="price-tag">250 BDT</td>
+                    <td class="price-tag">1,000 BDT</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td>
+                        <input type="button" value="Edit" class="btn-sm">
+                        <input type="button" value="Delete" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Karcher K2 Pressure Washer</b></td>
+                    <td>Power &amp; DIY Tools</td>
+                    <td class="price-tag">200 BDT</td>
+                    <td class="price-tag">700 BDT</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-warning">Rented Out</span></td>
+                    <td>
+                        <input type="button" value="Edit" class="btn-sm">
+                        <input type="button" value="Delete" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Epson Full HD Projector</b></td>
+                    <td>Projectors &amp; Office</td>
+                    <td class="price-tag">300 BDT</td>
+                    <td class="price-tag">1,200 BDT</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-danger">Unavailable</span></td>
+                    <td>
+                        <input type="button" value="Edit" class="btn-sm">
+                        <input type="button" value="Delete" class="danger btn-sm">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="pricing">
+        <h3>Rental Price &amp; Availability Management</h3>
+        <form class="form-grid">
+            <div>
+                <label for="selecttool">Select Your Tool:</label>
+                <select name="selecttool" id="selecttool">
+                    <option value="ps5">Sony PlayStation 5 (PS5)</option>
+                    <option value="gopro">GoPro HERO12 Black Action Cam</option>
+                    <option value="washer">Karcher K2 Pressure Washer</option>
+                    <option value="projector">Epson Full HD Projector</option>
+                </select>
+            </div>
+            <div>
+                <label for="newstatus">Availability:</label>
+                <select name="newstatus" id="newstatus">
+                    <option value="available">Available</option>
+                    <option value="unavailable">Unavailable</option>
+                </select>
+            </div>
+            <div>
+                <label for="newhourly">New Hourly Price (BDT):</label>
+                <input type="number" name="newhourly" id="newhourly" min="0" value="350">
+            </div>
+            <div>
+                <label for="newdaily">New Daily Price (BDT):</label>
+                <input type="number" name="newdaily" id="newdaily" min="0" value="1500">
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Update Price &amp; Status">
+            </div>
+        </form>
+    </div>
+
+    <div class="box" id="requests">
+        <h3>Incoming Booking Requests</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Renter</th>
+                    <th>Phone</th>
+                    <th>Tool Requested</th>
+                    <th>Rental Dates</th>
+                    <th>Total Price</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>Tanvir Ahmed</td>
+                    <td>01712345678</td>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td>2026-12-05 to 2026-12-07 (2 Days)</td>
+                    <td class="price-tag">3,000 BDT</td>
+                    <td>
+                        <input type="button" value="Accept" class="btn-sm">
+                        <input type="button" value="Reject" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mehedi Hasan</td>
+                    <td>01822334455</td>
+                    <td>GoPro HERO12 Black</td>
+                    <td>2026-12-08 (5 Hours)</td>
+                    <td class="price-tag">1,250 BDT</td>
+                    <td>
+                        <input type="button" value="Accept" class="btn-sm">
+                        <input type="button" value="Reject" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tanjila Rahman</td>
+                    <td>01933445566</td>
+                    <td>Karcher K2 Pressure Washer</td>
+                    <td>2026-12-12 (1 Day)</td>
+                    <td class="price-tag">700 BDT</td>
+                    <td>
+                        <input type="button" value="Accept" class="btn-sm">
+                        <input type="button" value="Reject" class="danger btn-sm">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="reviews">
+        <h3>Renter Reviews on My Tools</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Renter</th>
+                    <th>Tool</th>
+                    <th>Rating</th>
+                    <th>Comment</th>
+                    <th>Date</th>
+                </tr>
+                <tr>
+                    <td>Ariful Islam</td>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td>
+                    <td>Clean console, both controllers worked smoothly. Great weekend experience!</td>
+                    <td>2026-11-24</td>
+                </tr>
+                <tr>
+                    <td>Nadia Chowdhury</td>
+                    <td>GoPro HERO12 Black</td>
+                    <td><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td>
+                    <td>Used it for my Cox's Bazar trip. Battery backup was solid.</td>
+                    <td>2026-11-15</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="history">
+        <h3>Rental History &amp; Earnings</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Tool</th>
+                    <th>Renter</th>
+                    <th>Rental Period</th>
+                    <th>Payment Method</th>
+                    <th>Earned</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Karcher K2 Pressure Washer</td>
+                    <td>Imran Hossain</td>
+                    <td>2026-12-01 to 2026-12-02</td>
+                    <td>bKash</td>
+                    <td class="price-tag">700 BDT</td>
+                    <td><span class="badge badge-info">Ongoing</span></td>
+                </tr>
+                <tr>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td>Ariful Islam</td>
+                    <td>2026-11-21 to 2026-11-23</td>
+                    <td>Nagad</td>
+                    <td class="price-tag">3,000 BDT</td>
+                    <td><span class="badge badge-success">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>GoPro HERO12 Black</td>
+                    <td>Nadia Chowdhury</td>
+                    <td>2026-11-10 to 2026-11-13</td>
+                    <td>bKash</td>
+                    <td class="price-tag">3,000 BDT</td>
+                    <td><span class="badge badge-success">Completed</span></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

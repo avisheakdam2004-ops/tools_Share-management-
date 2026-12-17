@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard - ToolShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Tool<span>Share</span> | Admin</h2>
+        <nav>
+            <a href="#overview" class="active">Overview</a>
+            <a href="#users">Users</a>
+            <a href="#listings">Tool Listings</a>
+            <a href="#bookings">Bookings</a>
+            <a href="#activity">Activities</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html" class="logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <div class="page-title">
+        <h1>Admin Dashboard</h1>
+        <p>Manage platform users, monitor tool listings, and oversee bookings across Bangladesh</p>
+    </div>
+
+    <div class="box" id="overview">
+        <h3>Platform Overview</h3>
+        <div class="cards">
+            <div class="card"><span>Total Users</span><b>540</b></div>
+            <div class="card"><span>Listed Tools</span><b>218</b></div>
+            <div class="card accent"><span>Active Bookings</span><b>64</b></div>
+            <div class="card"><span>Platform Volume</span><b>4,85,200 BDT</b></div>
+        </div>
+    </div>
+
+    <div class="box" id="users">
+        <h3>Manage Users</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>Rafiqul Islam</td>
+                    <td>rafiq@toolshare.bd</td>
+                    <td>Tool Owner</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-success">Verified</span></td>
+                    <td>
+                        <input type="button" value="Suspend" class="warning btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Nusrat Jahan</td>
+                    <td>nusrat@toolshare.bd</td>
+                    <td>Tool Owner</td>
+                    <td>Uttara, Dhaka</td>
+                    <td><span class="badge badge-warning">Pending</span></td>
+                    <td>
+                        <input type="button" value="Verify" class="btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Tanvir Ahmed</td>
+                    <td>tanvir@toolshare.bd</td>
+                    <td>Renter</td>
+                    <td>Mohammadpur, Dhaka</td>
+                    <td><span class="badge badge-success">Verified</span></td>
+                    <td>
+                        <input type="button" value="Suspend" class="warning btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Ashraf Uddin</td>
+                    <td>ashraf@toolshare.bd</td>
+                    <td>Tool Owner</td>
+                    <td>Chattogram</td>
+                    <td><span class="badge badge-danger">Suspended</span></td>
+                    <td>
+                        <input type="button" value="Verify" class="btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="listings">
+        <h3>Monitor Tool Listings</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Owner</th>
+                    <th>Daily Rate</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td>Gaming &amp; Consoles</td>
+                    <td>Rafiqul Islam</td>
+                    <td class="price-tag">1,500 BDT</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td><span class="badge badge-success">Approved</span></td>
+                    <td>
+                        <input type="button" value="Flag" class="warning btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Canon EOS 90D DSLR</td>
+                    <td>Cameras &amp; Drones</td>
+                    <td>Nusrat Jahan</td>
+                    <td class="price-tag">1,800 BDT</td>
+                    <td>Uttara, Dhaka</td>
+                    <td><span class="badge badge-warning">Pending Review</span></td>
+                    <td>
+                        <input type="button" value="Approve" class="btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>DJI Mini 3 Pro Drone</td>
+                    <td>Cameras &amp; Drones</td>
+                    <td>Mahmud Hasan</td>
+                    <td class="price-tag">2,500 BDT</td>
+                    <td>Banani, Dhaka</td>
+                    <td><span class="badge badge-success">Approved</span></td>
+                    <td>
+                        <input type="button" value="Flag" class="warning btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Bosch GSB 550 Impact Drill</td>
+                    <td>Power &amp; DIY Tools</td>
+                    <td>Kamrul Hasan</td>
+                    <td class="price-tag">500 BDT</td>
+                    <td>Mirpur, Dhaka</td>
+                    <td><span class="badge badge-success">Approved</span></td>
+                    <td>
+                        <input type="button" value="Flag" class="warning btn-sm">
+                        <input type="button" value="Remove" class="danger btn-sm">
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="bookings">
+        <h3>Oversee Bookings &amp; Payments</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Tool</th>
+                    <th>Renter</th>
+                    <th>Owner</th>
+                    <th>Amount</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>#TS-2041</td>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td>Tanvir Ahmed</td>
+                    <td>Rafiqul Islam</td>
+                    <td class="price-tag">3,100 BDT</td>
+                    <td>bKash</td>
+                    <td><span class="badge badge-success">Paid &amp; Approved</span></td>
+                </tr>
+                <tr>
+                    <td>#TS-2042</td>
+                    <td>Bosch GSB 550 Impact Drill</td>
+                    <td>Mehedi Hasan</td>
+                    <td>Kamrul Hasan</td>
+                    <td class="price-tag">1,000 BDT</td>
+                    <td>Nagad</td>
+                    <td><span class="badge badge-info">Ongoing</span></td>
+                </tr>
+                <tr>
+                    <td>#TS-2045</td>
+                    <td>Canon EOS 90D DSLR</td>
+                    <td>Tanjila Rahman</td>
+                    <td>Nusrat Jahan</td>
+                    <td class="price-tag">1,800 BDT</td>
+                    <td>Unpaid</td>
+                    <td><span class="badge badge-warning">Pending Approval</span></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="activity">
+        <h3>Platform Activity &amp; Moderation</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Activity</th>
+                    <th>User</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>2026-12-02</td>
+                    <td>New tool listing submitted: Canon EOS 90D DSLR</td>
+                    <td>Nusrat Jahan</td>
+                    <td><input type="button" value="Review" class="btn-sm"></td>
+                </tr>
+                <tr>
+                    <td>2026-12-01</td>
+                    <td>Late return report filed on JBL PartyBox 310</td>
+                    <td>Sajjad Hossain</td>
+                    <td><input type="button" value="Resolve" class="warning btn-sm"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

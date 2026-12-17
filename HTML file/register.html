@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - ToolShare Bangladesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-title">
+        <h1>ToolShare</h1>
+        <p>Create Your Account &amp; Start Sharing or Renting Tools</p>
+    </div>
+
+    <div class="box small">
+        <h3>User Registration</h3>
+
+        <form action="login.html">
+            <div>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" placeholder="e.g., Tanvir Ahmed" required>
+            </div>
+
+            <div>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div>
+                <label for="phone">Phone Number:</label>
+                <input type="text" name="phone" id="phone" placeholder="017XXXXXXXX" required>
+            </div>
+
+            <div>
+                <label for="location">City / Area:</label>
+                <select name="location" id="location">
+                    <option value="Dhaka - Dhanmondi">Dhaka - Dhanmondi</option>
+                    <option value="Dhaka - Uttara">Dhaka - Uttara</option>
+                    <option value="Dhaka - Mirpur">Dhaka - Mirpur</option>
+                    <option value="Dhaka - Gulshan / Banani">Dhaka - Gulshan / Banani</option>
+                    <option value="Dhaka - Bashundhara R/A">Dhaka - Bashundhara R/A</option>
+                    <option value="Chattogram">Chattogram</option>
+                    <option value="Sylhet">Sylhet</option>
+                    <option value="Rajshahi">Rajshahi</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="role">Register As:</label>
+                <select name="role" id="role">
+                    <option value="renter">Renter</option>
+                    <option value="owner">Tool Owner</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Create a strong password" required>
+            </div>
+
+            <div>
+                <label for="confirm">Confirm Password:</label>
+                <input type="password" name="confirm" id="confirm" placeholder="Re-enter password" required>
+            </div>
+
+            <div class="btn-group">
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+
+        <p class="center muted">Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+</body>
+</html>

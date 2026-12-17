@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Renter Dashboard - ToolShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Tool<span>Share</span> | Renter</h2>
+        <nav>
+            <a href="#browse" class="active">Browse Tools</a>
+            <a href="#book">Book Tool</a>
+            <a href="#bookings">My Bookings</a>
+            <a href="#payment">Payments</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#history">History</a>
+            <a href="profile.html">Profile</a>
+            <a href="login.html" class="logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <div class="page-title">
+        <h1>Renter Dashboard</h1>
+        <p>Search, book, pay online, and review tools from owners near you</p>
+    </div>
+
+    <div class="box">
+        <h3>My Rental Summary</h3>
+        <div class="cards">
+            <div class="card"><span>Active Rentals</span><b>2</b></div>
+            <div class="card accent"><span>Pending Requests</span><b>1</b></div>
+            <div class="card"><span>Completed Rentals</span><b>6</b></div>
+            <div class="card"><span>Total Spent</span><b>11,450 BDT</b></div>
+        </div>
+    </div>
+
+    <div class="box" id="browse">
+        <h3>Search &amp; Filter Tools</h3>
+        <form class="form-grid">
+            <div>
+                <label for="search">Tool Name:</label>
+                <input type="text" name="search" id="search" placeholder="e.g., PS5, DSLR, Drill, Drone...">
+            </div>
+            <div>
+                <label for="category">Category:</label>
+                <select name="category" id="category">
+                    <option value="all">All Categories</option>
+                    <option value="gaming">Gaming &amp; Consoles</option>
+                    <option value="camera">Cameras &amp; Drones</option>
+                    <option value="powertools">Power &amp; DIY Tools</option>
+                    <option value="audio">Audio &amp; Events</option>
+                    <option value="projector">Projectors &amp; Office</option>
+                    <option value="camping">Camping &amp; Outdoor</option>
+                </select>
+            </div>
+            <div>
+                <label for="location">Location:</label>
+                <select name="location" id="location">
+                    <option value="all">All Locations</option>
+                    <option value="Dhanmondi">Dhaka - Dhanmondi</option>
+                    <option value="Uttara">Dhaka - Uttara</option>
+                    <option value="Mirpur">Dhaka - Mirpur</option>
+                    <option value="Banani">Dhaka - Banani</option>
+                    <option value="Gulshan">Dhaka - Gulshan</option>
+                    <option value="Bashundhara">Dhaka - Bashundhara R/A</option>
+                    <option value="Chattogram">Chattogram</option>
+                </select>
+            </div>
+            <div>
+                <label for="maxprice">Max Daily Price (BDT):</label>
+                <input type="number" name="maxprice" id="maxprice" min="0" placeholder="e.g., 2000">
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Search Tools">
+                <input type="reset" value="Reset Filters">
+            </div>
+        </form>
+
+        <h4>Available Tools Near You</h4>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Owner</th>
+                    <th>Location</th>
+                    <th>Hourly / Daily Price</th>
+                    <th>Rating</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td><b>Sony PlayStation 5 (PS5)</b><br><span class="muted">With 2 DualSense Controllers</span></td>
+                    <td><span class="badge badge-info">Gaming</span></td>
+                    <td>Rafiqul Islam</td>
+                    <td>Dhanmondi, Dhaka</td>
+                    <td class="price-tag">350 BDT/hr<br>1,500 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.9</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+                <tr>
+                    <td><b>Canon EOS 90D DSLR</b><br><span class="muted">18-135mm &amp; 50mm Lens Kit</span></td>
+                    <td><span class="badge badge-info">Cameras</span></td>
+                    <td>Nusrat Jahan</td>
+                    <td>Uttara, Dhaka</td>
+                    <td class="price-tag">400 BDT/hr<br>1,800 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.8</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+                <tr>
+                    <td><b>DJI Mini 3 Pro Drone</b><br><span class="muted">4K Camera + Extra Battery</span></td>
+                    <td><span class="badge badge-info">Cameras</span></td>
+                    <td>Mahmud Hasan</td>
+                    <td>Banani, Dhaka</td>
+                    <td class="price-tag">600 BDT/hr<br>2,500 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.9</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+                <tr>
+                    <td><b>Bosch GSB 550 Impact Drill</b><br><span class="muted">With 40-piece Drill Bit Set</span></td>
+                    <td><span class="badge badge-info">Power Tools</span></td>
+                    <td>Kamrul Hasan</td>
+                    <td>Mirpur, Dhaka</td>
+                    <td class="price-tag">150 BDT/hr<br>500 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.7</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+                <tr>
+                    <td><b>Epson Full HD Projector</b><br><span class="muted">Includes 100-inch Foldable Screen</span></td>
+                    <td><span class="badge badge-info">Projectors</span></td>
+                    <td>Farhana Akter</td>
+                    <td>Gulshan, Dhaka</td>
+                    <td class="price-tag">300 BDT/hr<br>1,200 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.6</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+                <tr>
+                    <td><b>JBL PartyBox 310 Speaker</b><br><span class="muted">Portable Bluetooth + Mic</span></td>
+                    <td><span class="badge badge-info">Audio &amp; Events</span></td>
+                    <td>Sajjad Hossain</td>
+                    <td>Bashundhara R/A</td>
+                    <td class="price-tag">350 BDT/hr<br>1,400 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.8</span></td>
+                    <td><span class="badge badge-warning">Booked</span></td>
+                    <td><input type="button" value="Unavailable" class="secondary btn-sm"></td>
+                </tr>
+                <tr>
+                    <td><b>Quechua 4-Person Tent</b><br><span class="muted">Waterproof Camping Tent</span></td>
+                    <td><span class="badge badge-info">Camping</span></td>
+                    <td>Ashraf Uddin</td>
+                    <td>Chattogram</td>
+                    <td class="price-tag">100 BDT/hr<br>450 BDT/day</td>
+                    <td><span class="stars">&#9733; 4.5</span></td>
+                    <td><span class="badge badge-success">Available</span></td>
+                    <td><a href="#book" class="btn-link btn-sm">Book Now</a></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="book">
+        <h3>Tool Booking &amp; Reservation</h3>
+        <form class="form-grid">
+            <div>
+                <label for="tool">Select Tool:</label>
+                <select name="tool" id="tool">
+                    <option value="ps5">Sony PlayStation 5 (PS5) - 1,500 BDT/day</option>
+                    <option value="dslr">Canon EOS 90D DSLR - 1,800 BDT/day</option>
+                    <option value="drone">DJI Mini 3 Pro Drone - 2,500 BDT/day</option>
+                    <option value="drill">Bosch GSB 550 Impact Drill - 500 BDT/day</option>
+                    <option value="projector">Epson Full HD Projector - 1,200 BDT/day</option>
+                    <option value="tent">Quechua 4-Person Camping Tent - 450 BDT/day</option>
+                </select>
+            </div>
+            <div>
+                <label for="plan">Rental Plan:</label>
+                <select name="plan" id="plan">
+                    <option value="daily">Daily Rate</option>
+                    <option value="hourly">Hourly Rate</option>
+                </select>
+            </div>
+            <div>
+                <label for="startdate">Start Date:</label>
+                <input type="date" name="startdate" id="startdate" required>
+            </div>
+            <div>
+                <label for="enddate">End Date:</label>
+                <input type="date" name="enddate" id="enddate" required>
+            </div>
+            <div>
+                <label for="duration">Duration (Days or Hours):</label>
+                <input type="number" name="duration" id="duration" min="1" value="2">
+            </div>
+            <div>
+                <label for="pickup">Pickup / Delivery Note:</label>
+                <input type="text" name="pickup" id="pickup" placeholder="e.g., Will pick up at 5:00 PM">
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Submit Booking Request">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+    </div>
+
+    <div class="box" id="bookings">
+        <h3>My Booking Requests</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Booking ID</th>
+                    <th>Tool</th>
+                    <th>Owner</th>
+                    <th>Rental Period</th>
+                    <th>Total Cost</th>
+                    <th>Booking Status</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>#TS-2041</td>
+                    <td>Sony PlayStation 5 (PS5)</td>
+                    <td>Rafiqul Islam</td>
+                    <td>2026-12-05 to 2026-12-07 (2 Days)</td>
+                    <td class="price-tag">3,000 BDT</td>
+                    <td><span class="badge badge-success">Approved</span></td>
+                    <td><a href="#payment" class="btn-link btn-sm">Pay Now</a></td>
+                </tr>
+                <tr>
+                    <td>#TS-2045</td>
+                    <td>Canon EOS 90D DSLR</td>
+                    <td>Nusrat Jahan</td>
+                    <td>2026-12-10 to 2026-12-11 (1 Day)</td>
+                    <td class="price-tag">1,800 BDT</td>
+                    <td><span class="badge badge-warning">Pending</span></td>
+                    <td><input type="button" value="Cancel" class="danger btn-sm"></td>
+                </tr>
+                <tr>
+                    <td>#TS-2032</td>
+                    <td>DJI Mini 3 Pro Drone</td>
+                    <td>Mahmud Hasan</td>
+                    <td>2026-11-28 (4 Hours)</td>
+                    <td class="price-tag">2,400 BDT</td>
+                    <td><span class="badge badge-danger">Rejected</span></td>
+                    <td><a href="#browse" class="btn-link btn-sm secondary">Find Another</a></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="box" id="payment">
+        <h3>Online Payment Management</h3>
+        <div class="payment-summary">
+            <p><b>Selected Booking:</b> #TS-2041 &mdash; Sony PlayStation 5 (PS5) for 2 Days</p>
+            <p><b>Rental Fee:</b> 3,000 BDT | <b>Platform Fee:</b> 100 BDT | <b>Total Payable:</b> <span class="price-tag">3,100 BDT</span></p>
+        </div>
+
+        <form class="form-grid">
+            <div>
+                <label for="paybooking">Booking Reference:</label>
+                <select name="paybooking" id="paybooking">
+                    <option value="TS-2041">#TS-2041 - Sony PlayStation 5 (3,100 BDT)</option>
+                </select>
+            </div>
+            <div>
+                <label for="method">Payment Method:</label>
+                <select name="method" id="method">
+                    <option value="bkash">bKash</option>
+                    <option value="nagad">Nagad</option>
+                    <option value="rocket">Rocket</option>
+                    <option value="card">Visa / MasterCard</option>
+                </select>
+            </div>
+            <div>
+                <label for="account">Wallet / Card Number:</label>
+                <input type="text" name="account" id="account" placeholder="017XXXXXXXX or Card Number">
+            </div>
+            <div>
+                <label for="txnid">Transaction ID / PIN Confirmation:</label>
+                <input type="text" name="txnid" id="txnid" placeholder="e.g., BKH8923410">
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Confirm Online Payment (3,100 BDT)">
+            </div>
+        </form>
+    </div>
+
+    <div class="box" id="reviews">
+        <h3>User Reviews &amp; Ratings</h3>
+        <form class="form-grid">
+            <div>
+                <label for="revtool">Select Completed Rental:</label>
+                <select name="revtool" id="revtool">
+                    <option value="drill">Bosch GSB 550 Impact Drill (Kamrul Hasan)</option>
+                    <option value="projector">Epson Full HD Projector (Farhana Akter)</option>
+                    <option value="ps5">Sony PlayStation 5 (Rafiqul Islam)</option>
+                </select>
+            </div>
+            <div>
+                <label for="rating">Rating:</label>
+                <select name="rating" id="rating">
+                    <option value="5">5 Stars - Excellent</option>
+                    <option value="4">4 Stars - Very Good</option>
+                    <option value="3">3 Stars - Average</option>
+                    <option value="2">2 Stars - Below Average</option>
+                    <option value="1">1 Star - Poor</option>
+                </select>
+            </div>
+            <div class="full-width">
+                <label for="comment">Your Review:</label>
+                <textarea name="comment" id="comment" rows="3" placeholder="Share your experience about the tool condition and owner behavior..."></textarea>
+            </div>
+            <div class="full-width btn-group">
+                <input type="submit" value="Submit Review">
+            </div>
+        </form>
+    </div>
+
+    <div class="box" id="history">
+        <h3>My Rental History</h3>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Owner</th>
+                    <th>Dates</th>
+                    <th>Amount Paid</th>
+                    <th>Payment</th>
+                    <th>Status</th>
+                </tr>
+                <tr>
+                    <td>Bosch GSB 550 Impact Drill</td>
+                    <td>Kamrul Hasan</td>
+                    <td>2026-12-01 to 2026-12-03</td>
+                    <td class="price-tag">1,000 BDT</td>
+                    <td>bKash</td>
+                    <td><span class="badge badge-info">Ongoing</span></td>
+                </tr>
+                <tr>
+                    <td>Epson Full HD Projector</td>
+                    <td>Farhana Akter</td>
+                    <td>2026-11-18 to 2026-11-19</td>
+                    <td class="price-tag">1,200 BDT</td>
+                    <td>Nagad</td>
+                    <td><span class="badge badge-success">Completed</span></td>
+                </tr>
+                <tr>
+                    <td>Canon EOS 90D DSLR</td>
+                    <td>Nusrat Jahan</td>
+                    <td>2026-10-25 to 2026-10-27</td>
+                    <td class="price-tag">3,600 BDT</td>
+                    <td>Visa Card</td>
+                    <td><span class="badge badge-success">Completed</span></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

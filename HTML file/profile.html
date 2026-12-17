@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile - ToolShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Tool<span>Share</span></h2>
+        <nav>
+            <a href="renter.html">Renter View</a>
+            <a href="owner.html">Owner View</a>
+            <a href="admin.html">Admin View</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="login.html" class="logout-link">Logout</a>
+        </nav>
+    </header>
+
+    <div class="page-title">
+        <h1>My Profile</h1>
+        <p>Manage your personal details, location, and account security</p>
+    </div>
+
+    <div class="box small">
+        <h3>Profile Information</h3>
+        <form>
+            <div>
+                <label for="fullname">Full Name:</label>
+                <input type="text" name="fullname" id="fullname" value="Tanvir Ahmed">
+            </div>
+            <div>
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" value="tanvir@toolshare.bd">
+            </div>
+            <div>
+                <label for="phone">Phone Number:</label>
+                <input type="text" name="phone" id="phone" value="01712345678">
+            </div>
+            <div>
+                <label for="location">City / Area:</label>
+                <input type="text" name="location" id="location" value="Dhanmondi, Dhaka">
+            </div>
+            <div>
+                <label for="role">Account Role:</label>
+                <select name="role" id="role">
+                    <option value="renter">Renter</option>
+                    <option value="owner">Tool Owner</option>
+                </select>
+            </div>
+            <div class="btn-group">
+                <input type="submit" value="Save Changes">
+            </div>
+        </form>
+    </div>
+
+    <div class="box small">
+        <h3>Change Password</h3>
+        <form>
+            <div>
+                <label for="oldpass">Current Password:</label>
+                <input type="password" name="oldpass" id="oldpass">
+            </div>
+            <div>
+                <label for="newpass">New Password:</label>
+                <input type="password" name="newpass" id="newpass">
+            </div>
+            <div>
+                <label for="confirm">Confirm New Password:</label>
+                <input type="password" name="confirm" id="confirm">
+            </div>
+            <div class="btn-group">
+                <input type="submit" value="Update Password">
+            </div>
+        </form>
+    </div>
+
+    <div class="box small">
+        <h3>Danger Zone</h3>
+        <p class="muted">Deleting your account will permanently remove your listings, bookings, and rental history.</p>
+        <input type="button" value="Delete My Account" class="danger">
+    </div>
+
+</body>
+</html>
